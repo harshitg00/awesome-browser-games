@@ -56,6 +56,7 @@ Immersive 3D browser games with full environment control.
 | Game Name | Direct Link | Description | Tags |
 | :--- | :--- | :--- | :--- |
 | **Vortellis Pizza** | https://poki.com/en/g/vortellis-pizza | 3D restaurant management and pizza delivery simulation. | `#3d` `#simulation` |
+| **Warship Workshop** | https://antgames.ai/play/warship-workshop/ | Free 3D warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls in 6 classes, AUTO DESIGN, and a 1,000-place ladder. | `#3d` `#strategy` `#autobattler` |
 
 ## 🤝 Contributing
 Suggestions and contributions are welcome! Please check out our [Contributing Guidelines](CONTRIBUTING.md) before submitting a Pull Request.
