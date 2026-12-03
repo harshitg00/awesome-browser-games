@@ -59,3 +59,13 @@ Immersive 3D browser games with full environment control.
 
 ## 🤝 Contributing
 Suggestions and contributions are welcome! Please check out our [Contributing Guidelines](CONTRIBUTING.md) before submitting a Pull Request.
+## 🕹️ Arcade & Puzzle Games
+
+Classic arcade and puzzle games playable instantly in your browser.
+
+| Game Name | Direct Link | Description | Tags |
+| :--- | :--- | :--- | :--- |
+| **Neon Snake** | https://gameoll.com/play-games/neon-snake-game/ | A glowing take on classic snake: eat, grow, and chase high scores. Built with AI assistance, hand-tuned and play-tested by GameOLL. | `#arcade` `#snake` |
+| **Minesweeper** | https://gameoll.com/play-games/minesweeper-game/ | The classic logic puzzle: flag the mines and clear the board. Built with AI assistance, hand-tuned and play-tested by GameOLL. | `#puzzle` `#logic` |
+| **Tile Merge 2048** | https://gameoll.com/play-games/2048-game/ | Slide and merge numbered tiles to reach 2048. Built with AI assistance, hand-tuned and play-tested by GameOLL. | `#puzzle` `#2048` |
+- [🕹️ Arcade & Puzzle Games](#️-arcade--puzzle-games)
