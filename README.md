@@ -19,6 +19,7 @@ Casual, quick-play word puzzles and vocabulary games.
 | **Strands** | https://www.nytimes.com/games/strands | Find hidden words by connecting letters on a grid. | `#daily` `#wordsearch` |
 | **Connections** | https://www.nytimes.com/games/connections | Group four items that share a common thread. | `#logic` `#daily` |
 | **Contexto** | https://contexto.me | Find the secret word using AI-driven semantic similarity rankings. | `#ai` `#deduction` |
+| **Vroomillion Unlimited** | https://vroomillion.online/ | 8-bit OutRun highway trivia racer where rarer answers boost your car farther across 2.4 KM. | `#daily` `#trivia` `#racing` |
 
 ### 🧩 Complex Word Games
 Deeper, highly strategic, or challenging word puzzles that require extra brainpower.
@@ -49,6 +50,7 @@ Play with friends, best with a gamepad / game controller connected to your brows
 | :--- | :--- | :--- | :--- |
 | **Gaming Couch** | https://play.gamingcouch.com/?from=home | Central hub for browser-based local competitive party games. | `#hub` `#versus` |
 | **Couch Games** | https://couchgames.com/ | Directory and platform dedicated to co-op multiplayer games. | `#hub` `#co-op` |
+| **Vroomillion Unlimited (2P)** | https://vroomillion.online/2-player/ | Local pass-and-play dual-car trivia highway duel in one browser tab. | `#local-2p` `#trivia` |
 
 ## 🕹️ First-Person / Third-Person 3D Games
 Immersive 3D browser games with full environment control.
