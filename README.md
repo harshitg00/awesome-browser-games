@@ -20,6 +20,7 @@ Casual, quick-play word puzzles and vocabulary games.
 | **Connections** | https://www.nytimes.com/games/connections | Group four items that share a common thread. | `#logic` `#daily` |
 | **Contexto** | https://contexto.me | Find the secret word using AI-driven semantic similarity rankings. | `#ai` `#deduction` |
 
+| **Spelling Bee Answers Today** | https://spellingbeeanswerstoday.com/ | Daily NYT Spelling Bee answers, hints, pangrams and a free solver. | `#daily` `#puzzle` `#word` |
 ### 🧩 Complex Word Games
 Deeper, highly strategic, or challenging word puzzles that require extra brainpower.
 
