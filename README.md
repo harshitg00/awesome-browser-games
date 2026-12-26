@@ -19,6 +19,7 @@ Casual, quick-play word puzzles and vocabulary games.
 | **Strands** | https://www.nytimes.com/games/strands | Find hidden words by connecting letters on a grid. | `#daily` `#wordsearch` |
 | **Connections** | https://www.nytimes.com/games/connections | Group four items that share a common thread. | `#logic` `#daily` |
 | **Contexto** | https://contexto.me | Find the secret word using AI-driven semantic similarity rankings. | `#ai` `#deduction` |
+| **3Pick2** | https://3pick2.com | Free, no-login daily dilemma game: pick 2 of 3 tempting options, drop 1 for a hidden twist and roast, and share one link for friends to guess your pick. | `#daily` `#casual` `#puzzle` |
 
 ### 🧩 Complex Word Games
 Deeper, highly strategic, or challenging word puzzles that require extra brainpower.
