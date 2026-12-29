@@ -56,6 +56,7 @@ Immersive 3D browser games with full environment control.
 | Game Name | Direct Link | Description | Tags |
 | :--- | :--- | :--- | :--- |
 | **Vortellis Pizza** | https://poki.com/en/g/vortellis-pizza | 3D restaurant management and pizza delivery simulation. | `#3d` `#simulation` |
+| **Russia Drive** | https://www.russiadrive.com/ | Drive Russian cars through real quarters of a Siberian town and Moscow, in snow and traffic, alone or with friends. | `#3d` `#driving` `#multiplayer` |
 
 ## 🤝 Contributing
 Suggestions and contributions are welcome! Please check out our [Contributing Guidelines](CONTRIBUTING.md) before submitting a Pull Request.
