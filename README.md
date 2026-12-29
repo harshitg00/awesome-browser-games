@@ -19,6 +19,7 @@ Casual, quick-play word puzzles and vocabulary games.
 | **Strands** | https://www.nytimes.com/games/strands | Find hidden words by connecting letters on a grid. | `#daily` `#wordsearch` |
 | **Connections** | https://www.nytimes.com/games/connections | Group four items that share a common thread. | `#logic` `#daily` |
 | **Contexto** | https://contexto.me | Find the secret word using AI-driven semantic similarity rankings. | `#ai` `#deduction` |
+| **Rungaroo** | https://www.rungaroo.com/?utm_source=harshitg00_awesome_browser_games&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission | Free daily word ladder: change one letter at a time to get from the start word to the target, and every step must be a real word. | `#daily` `#word` `#puzzle` |
 
 ### 🧩 Complex Word Games
 Deeper, highly strategic, or challenging word puzzles that require extra brainpower.
