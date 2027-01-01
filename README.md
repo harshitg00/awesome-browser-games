@@ -55,6 +55,7 @@ Immersive 3D browser games with full environment control.
 
 | Game Name | Direct Link | Description | Tags |
 | :--- | :--- | :--- | :--- |
+| **Rome: War of Empires** | https://gameplayzone-dfq.pages.dev/en/games/rome-war-of-empires/ | Free 3D real-time Roman strategy game with 12 provinces (including Egypt), 4 civilizations, and 6 collectible heroes. | `#3d` `#strategy` `#rts` |
 | **Vortellis Pizza** | https://poki.com/en/g/vortellis-pizza | 3D restaurant management and pizza delivery simulation. | `#3d` `#simulation` |
 
 ## 🤝 Contributing
